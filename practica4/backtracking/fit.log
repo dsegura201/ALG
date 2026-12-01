@@ -1,0 +1,60 @@
+
+
+*******************************************************************************
+Wed May 22 18:01:03 2024
+
+
+FIT:    data read from 'BTC1.dat'
+        format = z
+        #datapoints = 12
+        residuals are weighted equally (unit weight)
+
+function used for fitting: c1(x)
+	c1(x)=2^a*x
+fitted parameters initialized with current variable values
+
+
+
+*******************************************************************************
+Wed May 22 18:01:24 2024
+
+
+FIT:    data read from 'BTC1.dat'
+        format = z
+        #datapoints = 12
+        residuals are weighted equally (unit weight)
+
+function used for fitting: c1(x)
+	c1(x)=2^a*x
+fitted parameters initialized with current variable values
+
+
+
+*******************************************************************************
+Wed May 22 18:03:33 2024
+
+
+FIT:    data read from 'BTC1.dat'
+        format = z
+        #datapoints = 12
+        residuals are weighted equally (unit weight)
+
+function used for fitting: c1(x)
+	c1(x)=2**a*x
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a            
+   0 2.3855746325e+03   0.00e+00  1.02e+01    1.000000e+00
+   7 7.4169953219e+00  -1.70e-04  1.02e-06   -3.519097e+00
+
+After 7 iterations the fit converged.
+final sum of squares of residuals : 7.417
+rel. change during last iteration : -1.70388e-09
+
+degrees of freedom    (FIT_NDF)                        : 11
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.821141
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.674272
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = -3.5191          +/- 0.5334       (15.16%)
