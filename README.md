@@ -7,12 +7,6 @@
 
 ---
 
-## 👥 Proyecto en equipo
-
-Las prácticas se han hecho entre **3 personas**, repartiéndonos los algoritmos. En la práctica 1, **yo me encargué de inserción y burbuja**.
-
----
-
 ## 🗂️ Prácticas
 
 | | Práctica | Contenido |
