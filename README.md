@@ -1,4 +1,4 @@
-h1 align="center">⚙️ Algorítmica · UGR</h1>
+<h1 align="center">⚙️ Algorítmica · UGR</h1>
 
 <p align="center">
   Prácticas de Algorítmica del Doble Grado en Informática y Matemáticas (Universidad de Granada).<br>
